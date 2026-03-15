@@ -1,0 +1,142 @@
+{
+  "Achievers": [
+    {
+      "id": "3",
+      "firstname": "Valiev",
+      "lastname": "Asadhonjonbek",
+      "Achievements": "High Performer",
+      "age": "17",
+      "faculty": "software enginerring"
+    },
+    {
+      "id": "4",
+      "firstname": "Ahororv",
+      "lastname": "Ahachan",
+      "Achievements": "Average",
+      "age": 17,
+      "faculty": "Football"
+    },
+    {
+      "id": "1770878841540",
+      "firstname": "Valiev",
+      "lastname": "Asad",
+      "Achievements": "High Performer",
+      "age": "17",
+      "faculty": "nonoe"
+    },
+    {
+      "id": "1771062721723",
+      "firstname": "sosed",
+      "lastname": "sosedskiy",
+      "Achievements": "High Performer",
+      "age": "222",
+      "faculty": "none"
+    },
+    {
+      "id": "1771167962727",
+      "firstname": "Abdullaev",
+      "lastname": "Habibullo",
+      "Achievements": "High Performer",
+      "age": "19",
+      "faculty": "Software enginerring"
+    },
+    {
+      "id": "1771403971867",
+      "firstname": "Abdullaev",
+      "lastname": "Habibullo",
+      "Achievements": "Average",
+      "age": "17",
+      "faculty": "Software enginerring"
+    },
+    {
+      "id": 1771491425653,
+      "firstname": "fasd",
+      "lastname": "fdas",
+      "Achievements": "High Performer",
+      "age": "12",
+      "faculty": "none"
+    }
+  ],
+  "Losers": [
+    {
+      "id": "1",
+      "firstname": "Abdullaev",
+      "lastname": "Muhhmadsodiq",
+      "Achievements": "Needs improvements",
+      "age": 17,
+      "faculty": "Trash"
+    },
+    {
+      "id": "2",
+      "firstname": "Sosed",
+      "lastname": "Sosedskiy",
+      "Achievements": "Needs improvements",
+      "age": 17,
+      "faculty": "Trash"
+    },
+    {
+      "id": "3",
+      "firstname": "Komilov",
+      "lastname": "Ali",
+      "Achievements": "Average",
+      "age": 20,
+      "faculty": "Trash"
+    },
+    {
+      "id": "4",
+      "firstname": "Valijon",
+      "lastname": "Shamshiev",
+      "Achievements": "Nothing",
+      "age": 21,
+      "faculty": "Nursing"
+    },
+    {
+      "id": "5",
+      "firstname": "Sosedskiy-2",
+      "lastname": "SoSed-olmagan",
+      "Achievements": "Needs improvements",
+      "age": 127,
+      "faculty": "Science"
+    },
+    {
+      "id": "6",
+      "firstname": "Yayhyahanov",
+      "lastname": "Komil",
+      "Achievements": "Needs improvements",
+      "age": 19,
+      "faculty": "Art"
+    },
+    {
+      "id": "7",
+      "firstname": "Gaybullaev",
+      "lastname": "Muhhmadsodiq",
+      "Achievements": "Average",
+      "age": 32,
+      "faculty": "Trash"
+    },
+    {
+      "id": "8",
+      "firstname": "Alimov",
+      "lastname": "MuhhammadAli",
+      "Achievements": "Needs improvements",
+      "age": 16,
+      "faculty": "Trash"
+    },
+    {
+      "id": "1771064475287",
+      "firstname": "ali",
+      "lastname": "sosad",
+      "Achievements": "Needs Improvement",
+      "age": "13",
+      "faculty": "none"
+    },
+    {
+      "id": 1771491556428,
+      "firstname": "Abdullaev",
+      "lastname": "Habibullo ",
+      "Achievements": "High Performer",
+      "age": "17",
+      "faculty": "none"
+    }
+  ]
+}
